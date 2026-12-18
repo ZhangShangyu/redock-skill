@@ -1,0 +1,4 @@
+interface:
+  display_name: "Redock mobile handoff"
+  short_description: "Resume a coding task and verify its preview over SSH"
+  default_prompt: "Use $redock-mobile-workflow to find my running task, verify any requested preview and leave a short phone handoff."
